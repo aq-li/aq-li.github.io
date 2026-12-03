@@ -416,6 +416,45 @@ h1 {
   background: #ffffff;
 }
 
+.embodiverse-teaser {
+  aspect-ratio: 16 / 9;
+  background: transparent;
+}
+
+.embodiverse-teaser:focus-visible .static-img {
+  opacity: 0;
+}
+
+.embodiverse-teaser:focus-visible .animated-img {
+  opacity: 1;
+}
+
+@media (hover: none) {
+  .embodiverse-teaser .static-img {
+    opacity: 0;
+  }
+
+  .embodiverse-teaser .animated-img {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .embodiverse-teaser .static-img {
+    opacity: 1;
+    transition: none;
+  }
+
+  .embodiverse-teaser .animated-img {
+    display: none;
+  }
+
+  .embodiverse-teaser:hover .static-img,
+  .embodiverse-teaser:focus-visible .static-img {
+    opacity: 1;
+  }
+}
+
 .research-details {
   padding: 20px;
   width: 70%;
